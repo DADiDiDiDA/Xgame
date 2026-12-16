@@ -3,17 +3,17 @@
         "$__mpe_code": {
             "prefix": "",
             "coordinateMode": "absolute-v1",
-            "lastSyncTime": 1790950896194,
+            "lastSyncTime": 1797373948917,
             "isModifiedExternally": false,
             "isDeleted": false,
-            "filePath": "D:\\Application\\Automate\\Git-Maawork\\Xgame\\assets\\resource\\pipeline\\联邦悬赏.json",
+            "filePath": "D:\\Automate\\Git-Maawork\\Xgame\\assets\\resource\\pipeline\\联邦悬赏.json",
             "savedViewport": {
-                "x": -11382,
-                "y": 379,
-                "zoom": 0.66
+                "x": -10861,
+                "y": -707,
+                "zoom": 0.59
             },
             "filename": "联邦悬赏",
-            "version": "v2.0.6"
+            "version": "v2.1.1"
         }
     },
     "$__mpe_anchor_判断需要点击哪个悬赏_联邦悬赏": {
@@ -159,7 +159,8 @@
         },
         "post_delay": 2000,
         "next": [
-            "选择派遣角色-联邦悬赏"
+            "选择派遣角色-联邦悬赏",
+            "[JumpBack]可执行派遣-联邦悬赏_第二次"
         ],
         "$__mpe_code": {
             "position": {
@@ -296,7 +297,8 @@
         },
         "post_delay": 2000,
         "next": [
-            "确认悬赏目标奖励-联邦悬赏"
+            "确认悬赏目标奖励-联邦悬赏",
+            "[JumpBack]悬赏目标已完成-联邦悬赏_第二次"
         ],
         "$__mpe_code": {
             "position": {
@@ -421,6 +423,33 @@
             }
         }
     },
+    "进入主菜单界面-第二次-联邦悬赏": {
+        "max_hit": 25,
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    625,
+                    6,
+                    80,
+                    75
+                ],
+                "template": [
+                    "主界面特征1.png"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 2000,
+        "$__mpe_code": {
+            "position": {
+                "x": 16411,
+                "y": 1076
+            }
+        }
+    },
     "进入主菜单界面-联邦悬赏": {
         "recognition": {
             "type": "TemplateMatch",
@@ -451,30 +480,38 @@
             }
         }
     },
-    "进入主菜单界面-第二次-联邦悬赏": {
+    "进入联邦悬赏界面-方法1-第二次-联邦悬赏": {
         "max_hit": 25,
         "recognition": {
-            "type": "TemplateMatch",
+            "type": "OCR",
             "param": {
                 "roi": [
-                    625,
-                    6,
-                    80,
-                    75
+                    46,
+                    148,
+                    616,
+                    739
                 ],
-                "template": [
-                    "主界面特征1.png"
+                "expected": [
+                    "联盟悬赏"
                 ]
             }
         },
         "action": {
-            "type": "Click"
+            "type": "Click",
+            "param": {
+                "target_offset": [
+                    0,
+                    -49,
+                    0,
+                    0
+                ]
+            }
         },
         "post_delay": 2000,
         "$__mpe_code": {
             "position": {
-                "x": 16411,
-                "y": 1076
+                "x": 17970,
+                "y": 337
             }
         }
     },
@@ -515,10 +552,10 @@
             }
         }
     },
-    "进入联邦悬赏界面-方法1-第二次-联邦悬赏": {
+    "进入联邦悬赏界面-方法2-第二次-联邦悬赏": {
         "max_hit": 25,
         "recognition": {
-            "type": "OCR",
+            "type": "TemplateMatch",
             "param": {
                 "roi": [
                     46,
@@ -526,27 +563,19 @@
                     616,
                     739
                 ],
-                "expected": [
-                    "联盟悬赏"
+                "template": [
+                    "联邦悬赏图标.png"
                 ]
             }
         },
         "action": {
-            "type": "Click",
-            "param": {
-                "target_offset": [
-                    0,
-                    -49,
-                    0,
-                    0
-                ]
-            }
+            "type": "Click"
         },
         "post_delay": 2000,
         "$__mpe_code": {
             "position": {
-                "x": 17970,
-                "y": 337
+                "x": 18007,
+                "y": 742
             }
         }
     },
@@ -579,33 +608,6 @@
             }
         }
     },
-    "进入联邦悬赏界面-方法2-第二次-联邦悬赏": {
-        "max_hit": 25,
-        "recognition": {
-            "type": "TemplateMatch",
-            "param": {
-                "roi": [
-                    46,
-                    148,
-                    616,
-                    739
-                ],
-                "template": [
-                    "联邦悬赏图标.png"
-                ]
-            }
-        },
-        "action": {
-            "type": "Click"
-        },
-        "post_delay": 2000,
-        "$__mpe_code": {
-            "position": {
-                "x": 18007,
-                "y": 742
-            }
-        }
-    },
     "选择悬赏目标-1": {
         "max_hit": 1,
         "action": {
@@ -619,10 +621,10 @@
                 ]
             }
         },
-        "post_delay": 2000,
         "anchor": {
             "判断需要点击哪个悬赏": "选择悬赏目标-1-第二次"
         },
+        "post_delay": 2000,
         "next": [
             "开始处理悬赏目标情况-联邦悬赏"
         ],
@@ -667,10 +669,10 @@
                 ]
             }
         },
-        "post_delay": 2000,
         "anchor": {
             "判断需要点击哪个悬赏": "选择悬赏目标-2-第二次"
         },
+        "post_delay": 2000,
         "next": [
             "开始处理悬赏目标情况-联邦悬赏"
         ],
@@ -715,10 +717,10 @@
                 ]
             }
         },
-        "post_delay": 2000,
         "anchor": {
             "判断需要点击哪个悬赏": "选择悬赏目标-3-第二次"
         },
+        "post_delay": 2000,
         "next": [
             "开始处理悬赏目标情况-联邦悬赏"
         ],
@@ -763,10 +765,10 @@
                 ]
             }
         },
-        "post_delay": 2000,
         "anchor": {
             "判断需要点击哪个悬赏": "选择悬赏目标-4-第二次"
         },
+        "post_delay": 2000,
         "next": [
             "开始处理悬赏目标情况-联邦悬赏"
         ],
@@ -811,10 +813,10 @@
                 ]
             }
         },
-        "post_delay": 2000,
         "anchor": {
             "判断需要点击哪个悬赏": "选择悬赏目标-5-第二次"
         },
+        "post_delay": 2000,
         "next": [
             "开始处理悬赏目标情况-联邦悬赏"
         ],
@@ -866,12 +868,13 @@
         },
         "post_delay": 2000,
         "next": [
-            "确认开始派遣-联邦悬赏"
+            "确认开始派遣-联邦悬赏",
+            "[JumpBack]选择派遣角色-联邦悬赏_第二次"
         ],
         "$__mpe_code": {
             "position": {
-                "x": 19494,
-                "y": 1850
+                "x": 19506,
+                "y": 1900
             }
         }
     },
@@ -883,6 +886,84 @@
             "position": {
                 "x": 17788,
                 "y": 2942
+            }
+        }
+    },
+    "悬赏目标已完成-联邦悬赏_第二次": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    410,
+                    562,
+                    91,
+                    58
+                ],
+                "expected": [
+                    "交付"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 2000,
+        "$__mpe_code": {
+            "position": {
+                "x": 19397,
+                "y": 1096
+            }
+        }
+    },
+    "可执行派遣-联邦悬赏_第二次": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    379,
+                    572,
+                    142,
+                    48
+                ],
+                "expected": [
+                    "选择代行者"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 2000,
+        "$__mpe_code": {
+            "position": {
+                "x": 19407,
+                "y": 1618
+            }
+        }
+    },
+    "选择派遣角色-联邦悬赏_第二次": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    146,
+                    964,
+                    141,
+                    51
+                ],
+                "expected": [
+                    "一键选择"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 2000,
+        "$__mpe_code": {
+            "position": {
+                "x": 19754,
+                "y": 1666
             }
         }
     }
