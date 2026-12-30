@@ -3,14 +3,14 @@
         "$__mpe_code": {
             "prefix": "",
             "coordinateMode": "absolute-v1",
-            "lastSyncTime": 1797373948917,
+            "lastSyncTime": 1798510177567,
             "isModifiedExternally": false,
             "isDeleted": false,
             "filePath": "D:\\Automate\\Git-Maawork\\Xgame\\assets\\resource\\pipeline\\联邦悬赏.json",
             "savedViewport": {
-                "x": -10861,
-                "y": -707,
-                "zoom": 0.59
+                "x": -12221,
+                "y": -704,
+                "zoom": 0.66
             },
             "filename": "联邦悬赏",
             "version": "v2.1.1"
@@ -169,6 +169,33 @@
             }
         }
     },
+    "可执行派遣-联邦悬赏_第二次": {
+        "max_hit": 25,
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    379,
+                    572,
+                    142,
+                    48
+                ],
+                "expected": [
+                    "选择代行者"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 2000,
+        "$__mpe_code": {
+            "position": {
+                "x": 19407,
+                "y": 1618
+            }
+        }
+    },
     "寻找是否有可领取的累计悬赏奖励": {
         "max_hit": 4,
         "recognition": {
@@ -288,7 +315,8 @@
                     58
                 ],
                 "expected": [
-                    "交付"
+                    "付",
+                    "交"
                 ]
             }
         },
@@ -304,6 +332,34 @@
             "position": {
                 "x": 19090,
                 "y": 1472
+            }
+        }
+    },
+    "悬赏目标已完成-联邦悬赏_第二次": {
+        "max_hit": 25,
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    410,
+                    562,
+                    91,
+                    58
+                ],
+                "expected": [
+                    "付",
+                    "交"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 2000,
+        "$__mpe_code": {
+            "position": {
+                "x": 19397,
+                "y": 1096
             }
         }
     },
@@ -878,72 +934,8 @@
             }
         }
     },
-    "都检查过了无法耗尽派遣次数": {
-        "next": [
-            "返回主界面开始"
-        ],
-        "$__mpe_code": {
-            "position": {
-                "x": 17788,
-                "y": 2942
-            }
-        }
-    },
-    "悬赏目标已完成-联邦悬赏_第二次": {
-        "recognition": {
-            "type": "OCR",
-            "param": {
-                "roi": [
-                    410,
-                    562,
-                    91,
-                    58
-                ],
-                "expected": [
-                    "交付"
-                ]
-            }
-        },
-        "action": {
-            "type": "Click"
-        },
-        "post_delay": 2000,
-        "$__mpe_code": {
-            "position": {
-                "x": 19397,
-                "y": 1096
-            }
-        },
-        "max_hit": 25
-    },
-    "可执行派遣-联邦悬赏_第二次": {
-        "recognition": {
-            "type": "OCR",
-            "param": {
-                "roi": [
-                    379,
-                    572,
-                    142,
-                    48
-                ],
-                "expected": [
-                    "选择代行者"
-                ]
-            }
-        },
-        "action": {
-            "type": "Click"
-        },
-        "post_delay": 2000,
-        "$__mpe_code": {
-            "position": {
-                "x": 19407,
-                "y": 1618
-            }
-        },
-        "max_hit": 25
-    },
     "选择派遣角色-联邦悬赏_第二次": {
+        "max_hit": 25,
         "recognition": {
             "type": "OCR",
             "param": {
@@ -967,7 +959,17 @@
                 "x": 19754,
                 "y": 1666
             }
-        },
-        "max_hit": 25
+        }
+    },
+    "都检查过了无法耗尽派遣次数": {
+        "next": [
+            "返回主界面开始"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 17788,
+                "y": 2942
+            }
+        }
     }
 }
