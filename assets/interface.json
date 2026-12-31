@@ -2,16 +2,18 @@
     "interface_version": 2,
     "name": "Xgame",
     "label": "众神派对",
-    "description": "众神派对自动化脚本",
+    "description": "《众神派对》自动化脚本：基于 MaaFramework，覆盖日常领取、区域派遣与多副本刷体力",
     "contact": "",
     "license": "MIT",
-    "welcome": "",
+    "welcome": "欢迎使用《众神派对》自动化脚本！默认已勾选全部任务；刷体力前请在选项中确认副本与具体关卡，并确保已登录到游戏主界面。",
     "version": "1.2.5",
     "controller": [
         {
             "name": "安卓端",
             "type": "Adb",
-            "display_short_side": 720
+            "display_short_side": 720,
+            "label": "安卓端（ADB）",
+            "description": "通过 ADB 连接安卓模拟器或真机，推荐 MuMu 模拟器（分辨率 1920 × 1080）"
         }
     ],
     "resource": [
@@ -31,35 +33,40 @@
             "option": [
                 "是否需要启动游戏"
             ],
-            "label": "🎮 进入游戏"
+            "label": "🎮 进入游戏",
+            "description": "启动并进入游戏主界面，可在选项中跳过启动"
         },
         {
             "name": "🛒 购物中心日常领取",
             "entry": "购物中心日常领取开始",
             "default_check": true,
             "doc": "进入购物中心领取每日免费礼包",
-            "label": "🛒 购物中心日常领取"
+            "label": "🛒 购物中心日常领取",
+            "description": "进入购物中心领取每日免费礼包"
         },
         {
             "name": "📮 友情点领取",
             "entry": "友情点领取开始",
             "default_check": true,
             "doc": "进入好友界面领取友情点",
-            "label": "📮 友情点领取"
+            "label": "📮 友情点领取",
+            "description": "进入好友界面领取友情点"
         },
         {
             "name": "🚀 区域派遣",
             "entry": "区域派遣开始",
             "default_check": true,
             "doc": "进入区域探索进行派遣",
-            "label": "🚀 区域派遣"
+            "label": "🚀 区域派遣",
+            "description": "进入区域探索进行派遣"
         },
         {
             "name": "🏛️ 联邦悬赏",
             "entry": "联邦悬赏开始",
             "default_check": true,
             "doc": "进入联邦悬赏进行派遣",
-            "label": "🏛️ 联邦悬赏"
+            "label": "🏛️ 联邦悬赏",
+            "description": "进入联邦悬赏进行派遣"
         },
         {
             "name": "⚔️ 刷体力-声波裂隙",
@@ -69,7 +76,8 @@
                 "刷体力-声波裂隙"
             ],
             "doc": "刷取声波裂隙",
-            "label": "⚔️ 刷体力-声波裂隙"
+            "label": "⚔️ 刷体力-声波裂隙",
+            "description": "刷取声波裂隙副本"
         },
         {
             "name": "⚔️ 刷体力-声之神迹",
@@ -79,7 +87,8 @@
                 "刷体力-声之神迹"
             ],
             "doc": "刷取声之神迹",
-            "label": "⚔️ 刷体力-声之神迹"
+            "label": "⚔️ 刷体力-声之神迹",
+            "description": "刷取声之神迹副本"
         },
         {
             "name": "⚔️ 刷体力-祭祀神迹",
@@ -89,21 +98,24 @@
                 "刷体力-祭祀神迹"
             ],
             "doc": "刷取祭祀神迹，并选择具体目标",
-            "label": "⚔️ 刷体力-祭祀神迹"
+            "label": "⚔️ 刷体力-祭祀神迹",
+            "description": "刷取祭祀神迹副本，可在选项中选择具体关卡"
         },
         {
             "name": "📋 领取任务奖励",
             "entry": "领取任务奖励开始",
             "default_check": true,
             "doc": "进入任务界面领取循环任务奖励",
-            "label": "📋 领取任务奖励"
+            "label": "📋 领取任务奖励",
+            "description": "进入任务界面领取循环任务奖励"
         },
         {
             "name": "📮 领取邮箱",
             "entry": "领取邮箱开始",
             "default_check": true,
             "doc": "领取邮件奖励",
-            "label": "📮 领取邮箱"
+            "label": "📮 领取邮箱",
+            "description": "领取邮箱内的全部奖励"
         }
     ],
     "option": {
@@ -121,7 +133,8 @@
                                 "需要启动游戏"
                             ]
                         }
-                    }
+                    },
+                    "description": "由脚本启动游戏"
                 },
                 {
                     "name": "跳过启动",
@@ -132,10 +145,11 @@
                                 "无需启动游戏"
                             ]
                         }
-                    }
+                    },
+                    "description": "不启动游戏，直接执行后续任务"
                 }
             ],
-            "description": "选择是否需要启动游戏。"
+            "description": "选择「进入游戏」任务是否由脚本启动游戏，默认启动游戏"
         },
         "刷体力-声波裂隙": {
             "type": "select",
@@ -151,10 +165,11 @@
                                 "刷取-声波裂隙"
                             ]
                         }
-                    }
+                    },
+                    "description": "刷取声波裂隙副本"
                 }
             ],
-            "description": "选择副本类型。"
+            "description": "声波裂隙副本固定为唯一选项，无需调整"
         },
         "刷体力-声之神迹": {
             "type": "select",
@@ -170,10 +185,11 @@
                                 "刷取-声之神迹"
                             ]
                         }
-                    }
+                    },
+                    "description": "刷取声之神迹副本"
                 }
             ],
-            "description": "选择副本类型。"
+            "description": "声之神迹副本固定为唯一选项，无需调整"
         },
         "刷体力-祭祀神迹": {
             "type": "select",
@@ -192,10 +208,11 @@
                                 "刷取-祭祀神迹"
                             ]
                         }
-                    }
+                    },
+                    "description": "刷取祭祀神迹，并联动出现具体关卡选项"
                 }
             ],
-            "description": "选择副本类型。"
+            "description": "祭祀神迹副本固定为唯一选项，选择后继续选择具体关卡"
         },
         "选择祭祀神迹关卡": {
             "type": "select",
@@ -212,7 +229,8 @@
                                 "[JumpBack]尝试关闭活动提示"
                             ]
                         }
-                    }
+                    },
+                    "description": "刷取克洛诺斯"
                 },
                 {
                     "name": "阿佩普",
@@ -224,7 +242,8 @@
                                 "[JumpBack]尝试关闭活动提示"
                             ]
                         }
-                    }
+                    },
+                    "description": "刷取阿佩普"
                 },
                 {
                     "name": "法芙娜",
@@ -236,7 +255,8 @@
                                 "[JumpBack]尝试关闭活动提示"
                             ]
                         }
-                    }
+                    },
+                    "description": "刷取法芙娜"
                 },
                 {
                     "name": "应龙",
@@ -248,10 +268,11 @@
                                 "[JumpBack]尝试关闭活动提示"
                             ]
                         }
-                    }
+                    },
+                    "description": "刷取应龙"
                 }
             ],
-            "description": "选择选择祭祀神迹关卡。"
+            "description": "选择「祭祀神迹」要刷取的首领关卡，默认克洛诺斯"
         }
     }
 }
